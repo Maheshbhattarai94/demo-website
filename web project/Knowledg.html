@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+      <section id="quiz" class="content-section">
+        <h2>Test Your Knowledge</h2>
+        <p class="quiz-subtitle">How well do you know Nepal's ancient history?</p>
+        
+        <div class="quiz-container">
+            <div id="question-box">
+                <h3>Which UNESCO World Heritage site in Nepal is celebrated as the birthplace of Lord Buddha?</h3>
+            </div>
+            
+            <div class="quiz-options">
+                <button class="quiz-opt" onclick="checkAnswer(false)">Swayambhunath</button>
+                <button class="quiz-opt" onclick="checkAnswer(true)">Lumbini Zone</button>
+                <button class="quiz-opt" onclick="checkAnswer(false)">Bhaktapur Square</button>
+                <button class="quiz-opt" onclick="checkAnswer(false)">Pashupatinath</button>
+            </div>
+            
+            <p id="quizFeedback" class="quiz-feedback-msg"></p>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
